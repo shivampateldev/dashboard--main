@@ -1,0 +1,60 @@
+{
+  "user": {
+    "id": "usr_001",
+    "name": "Rajesh Kumar",
+    "email": "rajesh.kumar@ieee.org",
+    "ieeeId": "IEEE-98765432",
+    "role": "MEMBER",
+    "verificationStatus": "VERIFIED",
+    "gisScore": 687,
+    "weeklyStreak": 12,
+    "dailyStreak": 4,
+    "joinDate": "2023-08-15",
+    "profileImage": "https://api.dicebear.com/7.x/avataaars/svg?seed=Rajesh"
+  },
+  "skills": [
+    {
+      "name": "Python",
+      "level": 8,
+      "maxLevel": 10,
+      "category": "Programming"
+    },
+    {
+      "name": "Machine Learning",
+      "level": 7,
+      "maxLevel": 10,
+      "category": "Programming"
+    },
+    {
+      "name": "Circuit Design",
+      "level": 6,
+      "maxLevel": 10,
+      "category": "Hardware"
+    },
+    {
+      "name": "Team Leadership",
+      "level": 7,
+      "maxLevel": 10,
+      "category": "Leadership"
+    },
+    {
+      "name": "Public Speaking",
+      "level": 6,
+      "maxLevel": 10,
+      "category": "Communication"
+    },
+    {
+      "name": "Research",
+      "level": 8,
+      "maxLevel": 10,
+      "category": "Research"
+    }
+  ],
+  "gisBreakdown": {
+    "academic": 185,
+    "technical": 210,
+    "leadership": 162,
+    "contribution": 130,
+    "total": 687
+  }
+}
